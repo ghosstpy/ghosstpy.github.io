@@ -74,46 +74,7 @@ FINAL EXPERIENCE
 
 ## Portfolio Website
 
-This repository contains the source code for the GHOSSTPY portfolio website.
-
-### Website Features
-
-- Dark interface with neon-green visual accents
-- Responsive layout for desktop, tablet, and mobile
-- Animated hero section and subtle reveal effects
-- About, expertise, workflow, tools, and contact sections
-- Direct email contact link
-- Custom profile logo
-
-## Run Locally
-
-No build tools or package installation are required.
-
-1. Clone the repository:
-
-   ```bash
-   git clone https://github.com/ghosstpy/ghosstpy.github.io.git
-   ```
-
-2. Open the project folder:
-
-   ```bash
-   cd ghosstpy.github.io
-   ```
-
-3. Open `index.html` in your browser.
-
-## Deploy with GitHub Pages
-
-1. Push the website files to the `main` branch.
-2. Make sure `index.html`, `style.css`, and `script.js` are in the repository root.
-3. Keep `profile.webp` in the repository root so the logo URL works.
-4. Open **Settings → Pages** in the GitHub repository.
-5. Under **Build and deployment**, choose **Deploy from a branch**.
-6. Select the `main` branch and `/ (root)` folder, then save.
-7. Once deployment finishes, visit:
-
-   **https://ghosstpy.github.io/**
+**https://ghosstpy.github.io/**
 
 ## Contact
 
